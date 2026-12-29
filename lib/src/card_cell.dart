@@ -115,8 +115,8 @@ class CardCell extends StatelessWidget {
         borderRadius: BorderRadius.circular(12),
         side: BorderSide(
           width: 2,
-          color: Theme.of(context).dividerColor.withOpacity(
-                Theme.of(context).brightness == Brightness.dark ? 0.4 : 0.1,
+          color: Theme.of(context).dividerColor.withValues(
+                alpha: Theme.of(context).brightness == Brightness.dark ? 0.4 : 0.1,
               ),
         ),
       ),

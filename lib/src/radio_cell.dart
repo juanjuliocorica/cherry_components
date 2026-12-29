@@ -26,7 +26,7 @@ class RadioCell<T> extends StatelessWidget {
       child: Container(
         padding: EdgeInsets.symmetric(horizontal: 20, vertical: 16),
         color:
-            _isChecked ? Theme.of(context).colorScheme.secondary.withOpacity(0.24) : null,
+            _isChecked ? Theme.of(context).colorScheme.secondary.withValues(alpha: 0.24) : null,
         child: Row(
           children: [
             Icon(

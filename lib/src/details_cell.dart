@@ -37,7 +37,7 @@ class DetailsCell extends StatelessWidget {
                       height: 40,
                       width: 40,
                       decoration: BoxDecoration(
-                        color: Theme.of(context).colorScheme.secondary.withOpacity(0.65),
+                        color: Theme.of(context).colorScheme.secondary.withValues(alpha: 0.65),
                         shape: BoxShape.circle,
                         border: Border.all(
                           color: Theme.of(context).colorScheme.secondary,

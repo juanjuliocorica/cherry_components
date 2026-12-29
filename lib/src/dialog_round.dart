@@ -27,7 +27,7 @@ Future<T?> showRoundDialog<T>({
     barrierDismissible: barrierDismissible,
     barrierColor: barrierColor,
     builder: (context) => Dialog(
-      backgroundColor: Theme.of(context).dialogBackgroundColor,
+      backgroundColor: Theme.of(context).dialogTheme.backgroundColor ?? Theme.of(context).colorScheme.surface,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.all(
           Radius.circular(kDialogCornerRadius),
@@ -57,7 +57,7 @@ Future<T?> showBottomRoundDialog<T>({
 }) {
   return showModalBottomSheet(
     context: context,
-    backgroundColor: Theme.of(context).dialogBackgroundColor,
+    backgroundColor: Theme.of(context).dialogTheme.backgroundColor ?? Theme.of(context).colorScheme.surface,
     isDismissible: barrierDismissible,
     barrierColor: barrierColor,
     enableDrag: enableDrag,
